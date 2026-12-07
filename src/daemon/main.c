@@ -79,10 +79,10 @@ handle_parent_connection (int s)
 
 	    do_read (s, parameter, cmnd->data_size);
 	} else if (cmnd->size) {
-	    if (cmnd->size >= BUFSIZ) {
+	    if (cmnd->size > _GLIBTOP_PARAM_SIZE) {
 	        syslog_message (LOG_WARNING,
 				"Client sent %" G_GUINT64_FORMAT " bytes, but buffer is %lu",
-				cmnd->size, (unsigned long)BUFSIZ);
+				cmnd->size, (unsigned long)_GLIBTOP_PARAM_SIZE);
 	        return;
 	    }
 

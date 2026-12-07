@@ -60,10 +60,10 @@ handle_slave_connection (int input, int output)
 
 			do_read (input, parameter, cmnd->data_size);
 		} else if (cmnd->size) {
-			if (cmnd->size >= BUFSIZ)
+			if (cmnd->size > _GLIBTOP_PARAM_SIZE)
 				glibtop_error ("Client sent %" G_GUINT64_FORMAT " bytes, "
 					       "but buffer is %lu",
-					       cmnd->size, (unsigned long)BUFSIZ);
+					       cmnd->size, (unsigned long)_GLIBTOP_PARAM_SIZE);
 
 			memcpy (parameter, cmnd->parameter, cmnd->size);
 		}
