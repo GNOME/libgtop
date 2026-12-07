@@ -1,9 +1,8 @@
-Unreleased: Overview of changes in 2.41.5
+7 December: Overview of changes in 2.41.5
 ================================================
 
 * Add CPU model name gathering from lscpu
 * Bounded inline parameter copy by parameter size (fixes #79)
-* CI: publish release tarballs via the GNOME release service
 
 17 November 2026: Overview of changes in 2.41.4
 ================================================
