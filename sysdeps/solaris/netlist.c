@@ -22,6 +22,7 @@
 #include <kstat.h>
 
 #include <glibtop/netlist.h>
+#include <glibtop/error.h>
 
 
 

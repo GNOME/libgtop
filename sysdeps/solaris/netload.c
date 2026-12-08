@@ -26,6 +26,7 @@
 
 #include "glibtop_private.h"
 
+#include <ctype.h>
 #include <errno.h>
 #include <string.h>
 #include <kstat.h>
